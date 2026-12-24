@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+    <action>
+        <actionName>CUSTOM-baseline</actionName>
+        <displayName>1 Baseline (standard_user)</displayName>
+        <goals><goal>clean</goal><goal>test</goal></goals>
+    </action>
+    <action>
+        <actionName>CUSTOM-rc</actionName>
+        <displayName>2 Release candidate (problem_user)</displayName>
+        <goals><goal>clean</goal><goal>test</goal></goals>
+        <properties><app.user>problem_user</app.user></properties>
+    </action>
+    <action>
+        <actionName>CUSTOM-smoke</actionName>
+        <displayName>3 Smoke tests only</displayName>
+        <goals><goal>clean</goal><goal>test</goal></goals>
+        <properties><groups>smoke</groups></properties>
+    </action>
+</actions>
